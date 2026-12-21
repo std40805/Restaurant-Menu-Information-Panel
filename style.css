@@ -1,0 +1,252 @@
+/* ===== Spice Garden - External Stylesheet ===== */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fdf6ec;
+  color: #3b2a20;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* ----- Header & navigation ----- */
+header {
+  background-color: #3b1010;
+  color: #fff8ee;
+  padding: 15px 30px;
+  border-bottom: 4px solid #e0a526;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff8ee;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #e0a526;
+  color: #3b1010;
+}
+
+/* ----- Sections ----- */
+section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 2px solid #e8d5b5;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+section.hero {
+  max-width: none;
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  margin-top: 0;
+}
+
+h2 {
+  color: #7a1f1f;
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 0;
+  border-bottom: 2px dashed #e0a526;
+  padding-bottom: 10px;
+}
+
+h3 {
+  margin: 0 0 8px;
+  color: #3b1010;
+}
+
+p { text-align: justify; }
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* ----- Menu filters ----- */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.filter-btn {
+  background-color: #ffffff;
+  color: #7a1f1f;
+  border: 2px solid #7a1f1f;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: #7a1f1f;
+  color: #ffffff;
+}
+
+/* ----- Menu cards ----- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.menu-item {
+  background-color: #fff8ee;
+  border: 1px solid #e0a526;
+  border-left: 6px solid #7a1f1f;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 0;
+}
+
+.menu-item p {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.price {
+  font-weight: bold;
+  color: #7a1f1f;
+  font-size: 1.1rem;
+}
+
+.menu-item.hidden { display: none; }
+
+/* ----- Info boxes ----- */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.info-box {
+  background-color: #fff8ee;
+  border: 2px solid #e8d5b5;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.info-box table { width: 100%; border-collapse: collapse; }
+.info-box td { padding: 5px 0; border-bottom: 1px solid #e8d5b5; }
+
+.open-status {
+  font-weight: bold;
+  text-align: center;
+  padding: 8px;
+  border-radius: 6px;
+}
+.open-status.open   { background-color: #d4edda; color: #1d6b2f; }
+.open-status.closed { background-color: #f8d7da; color: #8a1c26; }
+
+/* ----- Contact form ----- */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 5px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #cdb68f;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #7a1f1f;
+}
+
+input.invalid, textarea.invalid { border-color: #c0392b; background-color: #fdecea; }
+input.valid,   textarea.valid   { border-color: #27ae60; }
+
+.error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  display: block;
+  min-height: 1.1em;
+}
+
+.btn-submit {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #7a1f1f;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-submit:hover { background-color: #3b1010; }
+
+.form-message {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* ----- Footer ----- */
+footer {
+  background-color: #3b1010;
+  color: #fff8ee;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 4px solid #e0a526;
+}
+
+footer p { text-align: center; margin: 4px 0; }
+
+/* ----- Responsive ----- */
+@media (max-width: 600px) {
+  header { flex-direction: column; gap: 10px; }
+  nav ul { flex-wrap: wrap; justify-content: center; gap: 8px; }
+  section { margin: 15px 10px; padding: 20px; }
+  .hero h2 { font-size: 1.8rem !important; }
+}
