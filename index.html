@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spice Garden Restaurant - menu, opening hours and contact information.">
+  <title>Spice Garden Restaurant | Menu &amp; Information</title>
+
+  <!-- External CSS: primary styling -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS: page-specific styles -->
+  <style>
+    .hero {
+      background-color: #7a1f1f;
+      color: #fff8ee;
+      text-align: center;
+      padding: 70px 20px;
+      margin: 0;
+      border-bottom: 6px solid #e0a526;
+    }
+    .hero h2 { font-size: 2.4rem; margin-bottom: 10px; }
+    .hero p  { font-size: 1.15rem; max-width: 600px; margin: 0 auto 20px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>🌶️ Spice Garden</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#info">Visit Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero / Home -->
+    <section id="home" class="hero">
+      <h2>Where Every Bite Tells a Story</h2>
+      <p>Authentic Pakistani flavours, slow-cooked with fresh spices and served with warmth.</p>
+      <!-- Inline CSS: single element styling demonstration -->
+      <a href="#menu" class="btn" style="background-color:#e0a526; color:#3b1010; font-weight:bold; padding:12px 28px; border-radius:30px;">View Our Menu</a>
+    </section>
+
+    <!-- Section 2: About -->
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Spice Garden opened its doors with one simple idea: honest food made the way
+        grandmothers cooked it. Our chefs use hand-ground spices, fresh local
+        ingredients and traditional slow-cooking methods to bring you the true taste of home.
+      </p>
+      <p>
+        Whether you are joining us for a family dinner, a quick lunch or a
+        celebration, our friendly team makes sure every visit feels special.
+      </p>
+    </section>
+
+    <!-- Section 3: Menu (interactive filter) -->
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <p>Choose a category to filter the dishes.</p>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="starters">Starters</button>
+        <button class="filter-btn" data-category="mains">Main Course</button>
+        <button class="filter-btn" data-category="desserts">Desserts</button>
+        <button class="filter-btn" data-category="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-item" data-category="starters">
+          <h3>Chicken Samosa</h3>
+          <p>Crispy pastry filled with spiced chicken and herbs.</p>
+          <span class="price">PKR 250</span>
+        </article>
+        <article class="menu-item" data-category="starters">
+          <h3>Seekh Kebab</h3>
+          <p>Minced beef skewers grilled over charcoal, served with mint chutney.</p>
+          <span class="price">PKR 650</span>
+        </article>
+        <article class="menu-item" data-category="mains">
+          <h3>Chicken Karahi</h3>
+          <p>Tender chicken cooked in tomatoes, ginger and green chillies.</p>
+          <span class="price">PKR 1,800</span>
+        </article>
+        <article class="menu-item" data-category="mains">
+          <h3>Mutton Biryani</h3>
+          <p>Fragrant basmati rice layered with slow-cooked mutton and saffron.</p>
+          <span class="price">PKR 1,200</span>
+        </article>
+        <article class="menu-item" data-category="mains">
+          <h3>Daal Makhni</h3>
+          <p>Creamy black lentils simmered overnight with butter and spices.</p>
+          <span class="price">PKR 700</span>
+        </article>
+        <article class="menu-item" data-category="desserts">
+          <h3>Gulab Jamun</h3>
+          <p>Soft milk dumplings soaked in cardamom sugar syrup.</p>
+          <span class="price">PKR 300</span>
+        </article>
+        <article class="menu-item" data-category="desserts">
+          <h3>Kheer</h3>
+          <p>Traditional rice pudding with pistachios and almonds.</p>
+          <span class="price">PKR 350</span>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <h3>Mango Lassi</h3>
+          <p>Chilled yogurt drink blended with ripe mangoes.</p>
+          <span class="price">PKR 400</span>
+        </article>
+        <article class="menu-item" data-category="drinks">
+          <h3>Kashmiri Chai</h3>
+          <p>Pink tea with milk, cardamom and crushed nuts.</p>
+          <span class="price">PKR 250</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Restaurant information -->
+    <section id="info">
+      <h2>Visit Us</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>📍 Address</h3>
+          <p>12 Garden Road, Main Boulevard<br>Lahore, Pakistan</p>
+        </div>
+        <div class="info-box">
+          <h3>🕒 Opening Hours</h3>
+          <table>
+            <tr><td>Mon – Thu</td><td>12:00 PM – 11:00 PM</td></tr>
+            <tr><td>Fri – Sat</td><td>12:00 PM – 12:00 AM</td></tr>
+            <tr><td>Sunday</td><td>1:00 PM – 10:00 PM</td></tr>
+          </table>
+        </div>
+        <div class="info-box">
+          <h3>📞 Reservations</h3>
+          <p>Phone: +92 300 1234567<br>Email: hello@spicegarden.example</p>
+          <p id="openStatus" class="open-status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Contact form with validation -->
+    <section id="contact">
+      <h2>Contact &amp; Reservations</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <span class="error" id="nameError"></span>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <span class="error" id="emailError"></span>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="03001234567">
+        <span class="error" id="phoneError"></span>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Table for 4 on Saturday at 8 PM..."></textarea>
+        <span class="error" id="messageError"></span>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Spice Garden Restaurant. All rights reserved.</p>
+    <p>Made by Muhammad Huzaim Amjad (ID 42959) | ICT Lab 13 | CSP-111</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
