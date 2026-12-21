@@ -1,12 +1,8 @@
 AI PROMPTS DOCUMENTATION
 Project: Spice Garden Restaurant - Menu & Information Portal
 Course: CSP-111 Introduction to ICT | Lab 13
-
 AI tool used: Claude (Anthropic)
-
---------------------------------------------------
 PROMPT 1: Brand Identity
---------------------------------------------------
 Prompt:
 Act as a branding expert. Create a brand identity for a small family-owned Pakistani
 restaurant in Lahore. Give me: a restaurant name, a tagline under 8 words, and a
@@ -18,9 +14,7 @@ Tagline: "Where Every Bite Tells a Story"
 Story: Spice Garden was started with one idea: honest food made the way grandmothers
 cooked it. Hand-ground spices and slow cooking bring the taste of home to every table.
 
---------------------------------------------------
 PROMPT 2: Section Headings and Body Content
---------------------------------------------------
 Prompt:
 Act as a website copywriter. Write headings and short body text (2-3 sentences each)
 for the Home, About Us, Menu and Visit Us sections of a Pakistani restaurant website
