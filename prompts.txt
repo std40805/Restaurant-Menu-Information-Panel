@@ -1,0 +1,81 @@
+AI PROMPTS DOCUMENTATION
+Project: Spice Garden Restaurant - Menu & Information Portal
+Course: CSP-111 Introduction to ICT | Lab 13
+
+AI tool used: Claude (Anthropic)
+
+--------------------------------------------------
+PROMPT 1: Brand Identity
+--------------------------------------------------
+Prompt:
+Act as a branding expert. Create a brand identity for a small family-owned Pakistani
+restaurant in Lahore. Give me: a restaurant name, a tagline under 8 words, and a
+2-sentence brand story. Tone: warm, traditional and welcoming.
+
+Result used:
+Name: Spice Garden
+Tagline: "Where Every Bite Tells a Story"
+Story: Spice Garden was started with one idea: honest food made the way grandmothers
+cooked it. Hand-ground spices and slow cooking bring the taste of home to every table.
+
+--------------------------------------------------
+PROMPT 2: Section Headings and Body Content
+--------------------------------------------------
+Prompt:
+Act as a website copywriter. Write headings and short body text (2-3 sentences each)
+for the Home, About Us, Menu and Visit Us sections of a Pakistani restaurant website
+called "Spice Garden". Keep the language simple and friendly.
+
+Result used:
+HOME
+Heading: Where Every Bite Tells a Story
+Text: Authentic Pakistani flavours, slow-cooked with fresh spices and served with warmth.
+
+ABOUT US
+Heading: About Us
+Text: Spice Garden opened its doors with one simple idea: honest food made the way
+grandmothers cooked it. Our chefs use hand-ground spices, fresh local ingredients and
+traditional slow-cooking methods to bring you the true taste of home. Whether you are
+joining us for a family dinner, a quick lunch or a celebration, our friendly team makes
+sure every visit feels special.
+
+MENU
+Heading: Our Menu
+Text: Choose a category to filter the dishes.
+
+VISIT US
+Heading: Visit Us
+Text: Find our address, opening hours and reservation details below.
+
+--------------------------------------------------
+PROMPT 3: Product / Service Descriptions (Menu items)
+--------------------------------------------------
+Prompt:
+Write appetizing one-sentence descriptions (max 15 words each) for these 9 dishes:
+Chicken Samosa, Seekh Kebab, Chicken Karahi, Mutton Biryani, Daal Makhni, Gulab Jamun,
+Kheer, Mango Lassi, Kashmiri Chai. Also suggest realistic prices in Pakistani Rupees.
+
+Result used:
+Chicken Samosa - Crispy pastry filled with spiced chicken and herbs. (PKR 250)
+Seekh Kebab - Minced beef skewers grilled over charcoal, served with mint chutney. (PKR 650)
+Chicken Karahi - Tender chicken cooked in tomatoes, ginger and green chillies. (PKR 1,800)
+Mutton Biryani - Fragrant basmati rice layered with slow-cooked mutton and saffron. (PKR 1,200)
+Daal Makhni - Creamy black lentils simmered overnight with butter and spices. (PKR 700)
+Gulab Jamun - Soft milk dumplings soaked in cardamom sugar syrup. (PKR 300)
+Kheer - Traditional rice pudding with pistachios and almonds. (PKR 350)
+Mango Lassi - Chilled yogurt drink blended with ripe mangoes. (PKR 400)
+Kashmiri Chai - Pink tea with milk, cardamom and crushed nuts. (PKR 250)
+
+--------------------------------------------------
+PROMPT 4: Contact Information and Details
+--------------------------------------------------
+Prompt:
+Generate fictional but realistic contact details for a restaurant in Lahore: street
+address, phone number, email address and opening hours for Monday to Sunday.
+Format the hours as a simple list.
+
+Result used:
+Address: 12 Garden Road, Main Boulevard, Lahore, Pakistan
+Phone: +92 300 1234567
+Email: hello@spicegarden.example
+Hours: Mon-Thu 12 PM-11 PM, Fri-Sat 12 PM-12 AM, Sun 1 PM-10 PM
